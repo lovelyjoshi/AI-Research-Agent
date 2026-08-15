@@ -1,0 +1,35 @@
+# Core LLM
+openai>=1.50.0
+python-dotenv>=1.0.1
+
+# LangChain
+langchain>=0.3.0
+langchain-core>=0.3.0
+langchain-openai>=0.2.0
+langchain-community>=0.3.0
+langgraph>=0.2.30
+
+# Search Tool
+tavily-python>=0.5.0
+
+# Web Scraping
+beautifulsoup4>=4.12.3
+requests>=2.32.3
+lxml>=5.3.0
+
+# Data Validation
+pydantic>=2.9.0
+
+# Token Counting
+tiktoken>=0.8.0
+
+# Async Support
+aiohttp>=3.10.5
+httpx>=0.27.2
+
+# Logging & Utilities
+rich>=13.9.0
+tenacity>=9.0.0
+
+# Optional (Recommended)
+typing-extensions>=4.12.2
